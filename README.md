@@ -37,7 +37,6 @@
 
 ### My Stats - Mis Estadísticas
 <p align="left">
-  <a href="http://www.github.com/pdramirez-dev">
     <img src="https://github-readme-stats.vercel.app/api?username=pdramirez-dev&show_icons=true&hide=&count_private=true&title_color=ffffff&text_color=ffffff&icon_color=ffffff&bg_color=181824&hide_border=true" alt="PabloD's GitHub stats" />
   </a>
 </p>
