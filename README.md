@@ -46,11 +46,5 @@
   <a href="http://www.github.com/pdramirez-dev">
     <img src="https://github-readme-streak-stats.herokuapp.com/?user=pdramirez-dev&stroke=ffffff&background=181824&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" />
   </a>
-   <p> 
-      <a href="https://github.com/pdramirez-dev/github-readme-stats">
-      <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pdramirez-dev&layout=compact" />
-     </a>
-       
-</p>
 </p>
 
